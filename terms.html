@@ -25,6 +25,16 @@ p { margin: 0 0 14px; }
 ul { margin: 0 0 14px; padding-left: 22px; }
 li { margin-bottom: 8px; }
 footer { margin-top: 48px; padding-block: 20px 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
+form { display: grid; gap: 8px; max-width: 440px; }
+label { font-weight: 700; margin-top: 8px; }
+input:not([type=checkbox]) { font: inherit; width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid #8b879c; border-radius: 10px; }
+.check { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; margin-block: 14px 8px; }
+.check input { flex: none; width: 22px; height: 22px; margin: 4px 0 0; }
+button { font-family: inherit; font-size: 18px; font-weight: 700; min-height: 50px; padding: 8px 20px; border: 0; border-radius: 12px; background: #a3352b; color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button.plain { background: none; color: var(--link); text-decoration: underline; }
+#answer { min-height: 1.6em; margin-top: 16px; font-weight: 700; }
+.problem { color: #a3352b; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 3px; }
 </style>
 </head>
@@ -36,7 +46,7 @@ footer { margin-top: 48px; padding-block: 20px 40px; border-top: 1px solid var(-
 </header>
 <main>
 <p>Version 2027-01-01. In effect from January 1, 2027.</p>
-<p>These Terms are an agreement between you and Proethiopia, a developer based in Maryland, United States ("we", "us"), about the app ሚንቴፒያ for Grade 12 student ("the app"). Please read them. They limit what we are responsible for.</p>
+<p>These Terms are an agreement between you and Proethiopia ("we", "us"), about the app ሚንቴፒያ for Grade 12 student ("the app"). Please read them. They limit what we are responsible for.</p>
 <h2 id="the-main-points">The main points</h2>
 <ul>
 <li>The app is a study aid. It does not promise any exam result.</li>
@@ -51,7 +61,7 @@ footer { margin-top: 48px; padding-block: 20px 40px; border-top: 1px solid var(-
 <h2 id="2-who-can-use-the-app">2. Who can use the app</h2>
 <p>You must be at least 13. If you are under 18, or not yet an adult where you live, a parent or guardian must read and agree to these Terms for you.</p>
 <h2 id="3-your-account">3. Your account</h2>
-<p>An account is only needed for the Quiz challenge. Give a correct email address, keep your password to yourself, and tell us if someone else uses your account. You can ask us to delete your account at any time at <a href="mailto:minte0031@gmail.com">minte0031@gmail.com</a>.</p>
+<p>An account is only needed for the Quiz challenge. Give a correct email address, keep your password to yourself, and tell us if someone else uses your account. You can ask us to delete your account at any time through the developer contact under "App support" on the page of the app in Google Play.</p>
 <h2 id="4-what-the-app-is-and-what-it-is-not">4. What the app is, and what it is not</h2>
 <ul>
 <li>The app helps you study. It does not replace your school, your teachers or official books and notices.</li>
@@ -74,12 +84,12 @@ footer { margin-top: 48px; padding-block: 20px 40px; border-top: 1px solid var(-
 <li>Collect information about other users, or copy content with automatic tools</li>
 <li>Add advertising, spam or harmful files</li>
 </ul>
-<p>We may remove content, and limit or close accounts, when these rules are broken or when it is needed to protect others. Write to <a href="mailto:minte0031@gmail.com">minte0031@gmail.com</a> to report content or a user.</p>
+<p>We may remove content, and limit or close accounts, when these rules are broken or when it is needed to protect others. Write to us through the developer contact under "App support" on the page of the app in Google Play to report content or a user.</p>
 <h2 id="7-quizzes-and-pictures-you-add">7. Quizzes and pictures you add</h2>
 <p>What you make stays yours. You allow us to store it, show it to other users and change its format, free of charge and in every country, so that the app can work. This ends when you or we delete it, except for copies in backups.</p>
 <p>You promise that you made it or have permission to share it, and that it does not break the law or these Terms. We do not check every quiz before it appears, and the person who made it is responsible for it.</p>
 <h2 id="8-copyright-and-takedown-requests">8. Copyright and takedown requests</h2>
-<p>We respect copyright. If you believe that something in the app uses your work without permission, whether we or a user added it, send an email to <a href="mailto:minte0031@gmail.com">minte0031@gmail.com</a> with the subject "Copyright". Please include:</p>
+<p>We respect copyright. If you believe that something in the app uses your work without permission, whether we or a user added it, use the developer contact under "App support" on the page of the app in Google Play and begin your message with the word "Copyright". Please include:</p>
 <ul>
 <li>Your name, address, phone number and email address</li>
 <li>The work that was copied</li>
@@ -89,7 +99,7 @@ footer { margin-top: 48px; padding-block: 20px 40px; border-top: 1px solid var(-
 <li>Your signature. Typing your full name is enough.</li>
 </ul>
 <p>We will look at the notice promptly and remove or block content where that is right. We will tell the user who added it, if there is one.</p>
-<p><strong>If your content was removed by mistake,</strong> you can send a counter-notice to the same address. Include your name, address, phone number and signature, what was removed and where it was, and a statement under penalty of perjury that you believe in good faith it was removed by mistake. Also say that you accept the jurisdiction of the federal court for your address, or of any court district where we can be found if you live outside the United States, and that you accept legal papers from the person who complained. We may then put the content back, unless that person goes to court.</p>
+<p><strong>If your content was removed by mistake,</strong> you can send a counter-notice in the same way. Include your name, address, phone number and signature, what was removed and where it was, and a statement under penalty of perjury that you believe in good faith it was removed by mistake. Also say that you accept the jurisdiction of the federal court for your address, or of any court district where we can be found if you live outside the United States, and that you accept legal papers from the person who complained. We may then put the content back, unless that person goes to court.</p>
 <p>We close the accounts of users who break copyright again and again. A person who knowingly sends a false notice can be made to pay for the damage.</p>
 <h2 id="9-ads-and-other-services">9. Ads and other services</h2>
 <p>The app shows ads from Google and uses Google's services. We do not control what advertisers offer and are not responsible for their products or pages. Your internet provider may charge you for data.</p>
@@ -105,8 +115,8 @@ footer { margin-top: 48px; padding-block: 20px 40px; border-top: 1px solid var(-
 <h2 id="12-if-you-cause-a-claim-against-us">12. If you cause a claim against us</h2>
 <p>If another person makes a claim against us because of content you added or because you broke these Terms or the law, you agree to cover the reasonable costs and losses that come from it, as far as the law allows. This does not apply to the part that we caused. If you are not an adult, it applies only where the law allows it.</p>
 <h2 id="13-solving-a-dispute">13. Solving a dispute</h2>
-<p><strong>Talk to us first.</strong> Before going to court, send an email to <a href="mailto:minte0031@gmail.com">minte0031@gmail.com</a> that says what the problem is and what you would like us to do. Both sides then try to solve it in good faith for 30 days. Time limits for going to court stop during these 30 days, where the law allows it. Either side may still ask a court for an urgent order.</p>
-<p><strong>Law and courts.</strong> The law of the State of Maryland, United States, applies, without its rules on conflicts of law. Disputes that are not solved go to the state or federal courts in Maryland.</p>
+<p><strong>Talk to us first.</strong> Before going to court, write to us through the developer contact under "App support" on the page of the app in Google Play and say what the problem is and what you would like us to do. Both sides then try to solve it in good faith for 30 days. Time limits for going to court stop during these 30 days, where the law allows it. Either side may still ask a court for an urgent order.</p>
+<p><strong>Law and courts.</strong> The law of the place where Proethiopia is established applies, without its rules on conflicts of law. Disputes that are not solved go to the courts that are responsible for that place.</p>
 <p><strong>One person at a time.</strong> Where the law allows it, each side brings claims only for itself and not as part of a class or group case.</p>
 <p>If the law of the country where you live gives you rights that an agreement cannot take away, such as the right to use your own courts, you keep those rights.</p>
 <h2 id="14-changes-and-ending">14. Changes and ending</h2>
@@ -114,9 +124,9 @@ footer { margin-top: 48px; padding-block: 20px 40px; border-top: 1px solid var(-
 <h2 id="15-other-rules">15. Other rules</h2>
 <p>If a court finds that one part of these Terms is not valid, the rest still applies. If we do not act on a breach at once, we do not give up the right to act later. These Terms and the Privacy Policy are the whole agreement between us about the app. If you got the app from Google Play or another store, the rules of that store apply too, and the store is not responsible for the app.</p>
 <h2 id="contact">Contact</h2>
-<p>Proethiopia, Maryland, United States</p>
-<p>Email: <a href="mailto:minte0031@gmail.com">minte0031@gmail.com</a></p>
+<p>Proethiopia, developer of ሚንቴፒያ for Grade 12 student</p>
+<p>Write to us through the developer contact under "App support" on the page of the app in Google Play.</p>
 </main>
-<footer>Proethiopia, Maryland, United States. <a href="mailto:minte0031@gmail.com">minte0031@gmail.com</a></footer>
+<footer>Proethiopia, developer of ሚንቴፒያ for Grade 12 student</footer>
 </body>
 </html>
