@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account | ሚንቴፒያ for Grade 12 student</title>
+<meta name="description" content="Delete your account of the app ሚንቴፒያ for Grade 12 student by Proethiopia.">
+<link rel="canonical" href="https://ethiosoft123.github.io/delete-account.html">
+<link rel="icon" href="m.ico">
+<style>
+:root { color-scheme: light; --ink: #1d1836; --muted: #56526b; --line: #e2e1e8; --link: #2450bd; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font: 18px/1.6 "Source Sans 3", "Noto Sans Ethiopic", system-ui, sans-serif; overflow-wrap: break-word; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 20px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 16px; }
+nav a { padding: 8px 0; }
+a { color: var(--link); text-underline-offset: 3px; }
+a[aria-current] { color: var(--ink); font-weight: 700; text-decoration: none; }
+h1, h2 { font-family: Gabarito, "Noto Sans Ethiopic", "Trebuchet MS", sans-serif; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(34px, 8vw, 48px); margin: 28px 0 8px; }
+.app { margin: 0 0 20px; color: var(--muted); }
+h2 { font-size: 25px; margin: 40px 0 10px; scroll-margin-top: 16px; }
+p { margin: 0 0 14px; }
+ul { margin: 0 0 14px; padding-left: 22px; }
+li { margin-bottom: 8px; }
+footer { margin-top: 48px; padding-block: 20px 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
+form { display: grid; gap: 8px; max-width: 440px; }
+label { font-weight: 700; margin-top: 8px; }
+input:not([type=checkbox]) { font: inherit; width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid #8b879c; border-radius: 10px; }
+.check { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; margin-block: 14px 8px; }
+.check input { flex: none; width: 22px; height: 22px; margin: 4px 0 0; }
+button { font-family: inherit; font-size: 18px; font-weight: 700; min-height: 50px; padding: 8px 20px; border: 0; border-radius: 12px; background: #a3352b; color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button.plain { background: none; color: var(--link); text-decoration: underline; }
+#answer { min-height: 1.6em; margin-top: 16px; font-weight: 700; }
+.problem { color: #a3352b; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Legal pages"><a href="policy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="delete-account.html" aria-current=page>Delete your account</a></nav>
+<h1>Delete your account</h1>
+<p class="app">ሚንቴፒያ for Grade 12 student, by Proethiopia</p>
+</header>
+<main>
+<p>This page deletes your account in the app ሚንቴፒያ for Grade 12 student. It happens at once, without an email to us. You can do the same in the app: open Settings, then "Delete account and data" (version 1.7.0 or newer).</p>
+<h2>What is deleted</h2>
+<ul>
+<li>Your account, name and email address</li>
+<li>Your quiz results, points and place in the ranking</li>
+<li>Quizzes you made and pictures you added</li>
+</ul>
+<p>Google's backups can keep a copy for up to 180 days. Your progress without an account is only on your phone: remove the app, or use "Start again" in its Settings, to delete that too.</p>
+<h2>Delete my account</h2>
+<form>
+<label for="email">Email address of your account</label>
+<input id="email" type="email" autocomplete="username" required>
+<label for="password">Password</label>
+<input id="password" type="password" autocomplete="current-password" required>
+<label class="check"><input id="sure" type="checkbox" required> I want to delete my account and its data. This cannot be undone.</label>
+<button id="delete" type="submit" disabled>Delete my account</button>
+<button id="reset" type="button" class="plain">I forgot my password</button>
+</form>
+<p id="answer" role="status"></p>
+<noscript><p class="problem">Turn on JavaScript in your browser to use this page.</p></noscript>
+<script src="delete-account.js" defer></script>
+
+</main>
+<footer>Proethiopia. <a href="mailto:minte0031@gmail.com">minte0031@gmail.com</a></footer>
+</body>
+</html>
